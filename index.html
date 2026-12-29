@@ -1,19 +1,109 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Peter Chibuzor | n8n Enterprise Automation & RevOps</title><meta name="description" content="I build systems that reply, book and follow up. n8n enterprise automation, CRM, supervised AI lead follow-up and Power BI reporting."><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#04142e;color:#eef6ff;line-height:1.6}a{color:#38bdf8}.wrap{max-width:1120px;margin:auto;padding:28px}nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:14px}.brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #0ea5e9}.btn{background:#0ea5e9;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700}.hero{padding:64px 0 36px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 18px}.hero p{font-size:20px;color:#bfdbfe;max-width:760px}.pills span{display:inline-block;border:1px solid #2563eb;border-radius:999px;padding:7px 14px;margin:5px;color:#bae6fd}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:34px 0}.card{background:#07234d;border:1px solid #164e7a;border-radius:24px;padding:28px}.num{width:48px;height:48px;border-radius:50%;background:#0ea5e9;display:grid;place-items:center;font-weight:800;font-size:20px}.card h3{font-size:26px;line-height:1.2}.muted{color:#7dd3fc;font-weight:700}.tag{display:inline-block;background:#0b3268;border-radius:999px;padding:6px 12px;margin:4px;font-size:14px}h2{font-size:36px;margin-top:54px}footer{padding:44px 0;color:#93c5fd}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peter Chibuzor | n8n Enterprise Automation & RevOps</title>
+<meta name="description" content="Peter Chibuzor builds n8n enterprise automation systems that reply, book and follow up. Supervised AI, CRM, RevOps and Power BI reporting for SMEs.">
+<style>
+:root{--navy:#03122b;--blue:#0ea5e9;--cyan:#22d3ee;--violet:#8b5cf6;--gold:#f59e0b;--green:#34d399;--pink:#f472b6;--text:#eef6ff;--muted:#a9c6e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(900px 500px at 15% -5%,rgba(14,165,233,.35),transparent),radial-gradient(800px 500px at 90% 10%,rgba(139,92,246,.30),transparent),radial-gradient(700px 500px at 50% 110%,rgba(245,158,11,.18),transparent),var(--navy);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:var(--cyan)} .wrap{max-width:1180px;margin:auto;padding:26px}
+nav{position:sticky;top:14px;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:rgba(4,25,55,.82);backdrop-filter:blur(14px);border:1px solid rgba(56,189,248,.35);border-radius:999px;padding:10px 18px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.brand{display:flex;align-items:center;gap:14px}.brand img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--blue)}
+.links a{margin:0 10px;color:#dbeafe;text-decoration:none;font-weight:600}.links a:hover{color:var(--cyan)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff!important;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 12px 30px rgba(14,165,233,.35);transition:.25s}.btn:hover{transform:translateY(-2px) scale(1.02)}
+.btn.gold{background:linear-gradient(135deg,var(--gold),var(--pink))}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;padding:72px 0 44px}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.links{display:none}}
+.eyebrow{color:var(--gold);font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(42px,6.5vw,76px);line-height:1.02;margin:14px 0}h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px;color:var(--muted);max-width:760px}
+.pills span{display:inline-block;border:1px solid rgba(56,189,248,.5);background:rgba(14,165,233,.12);border-radius:999px;padding:7px 14px;margin:5px;color:#bae6fd;font-weight:700}
+.portrait{position:relative}.portrait img{width:100%;border-radius:32px;border:1px solid rgba(56,189,248,.45);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.badge{position:absolute;left:18px;bottom:18px;background:rgba(3,18,43,.88);border:1px solid rgba(52,211,153,.6);padding:12px 16px;border-radius:18px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:26px 0}.stat{background:rgba(7,35,77,.75);border:1px solid rgba(56,189,248,.28);border-radius:22px;padding:22px}.stat b{font-size:34px;color:var(--cyan)}
+h2{font-size:clamp(30px,4vw,44px);margin:64px 0 10px}.sub{color:var(--muted);max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:28px 0}
+.card{background:linear-gradient(160deg,rgba(10,45,95,.92),rgba(5,25,55,.92));border:1px solid rgba(56,189,248,.30);border-radius:26px;padding:28px;transition:.3s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--blue),var(--violet),var(--gold))}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan);box-shadow:0 24px 55px rgba(0,0,0,.4)}
+.num{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));display:grid;place-items:center;font-weight:900;font-size:20px}
+.card h3{font-size:26px;line-height:1.2}.muted{color:var(--cyan);font-weight:800}.tag{display:inline-block;background:rgba(14,165,233,.16);border:1px solid rgba(56,189,248,.35);border-radius:999px;padding:6px 12px;margin:4px;font-size:14px}
+.flow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0}.step{background:rgba(7,35,77,.85);border:1px solid rgba(139,92,246,.45);border-radius:18px;padding:16px 18px;font-weight:800}.arrow{color:var(--gold);font-size:24px;font-weight:900}
+.timeline{border-left:3px solid var(--blue);padding-left:24px}.timeline div{margin:22px 0}.timeline b{color:var(--gold)}
+details{background:rgba(7,35,77,.75);border:1px solid rgba(56,189,248,.28);border-radius:18px;padding:18px 22px;margin:12px 0}summary{font-weight:900;cursor:pointer}
+.cta{text-align:center;background:linear-gradient(135deg,rgba(14,165,233,.25),rgba(139,92,246,.25),rgba(245,158,11,.20));border:1px solid rgba(56,189,248,.45);border-radius:32px;padding:44px 26px;margin:64px 0}
+footer{padding:36px 0 54px;color:var(--muted);text-align:center}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s}.reveal.show{opacity:1;transform:none}
+.marquee{white-space:nowrap;overflow:hidden;border-block:1px solid rgba(56,189,248,.3);padding:14px 0;color:#bae6fd;font-weight:900;letter-spacing:.08em}
+.marquee span{display:inline-block;animation:scroll 24s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
 </style></head><body><div class="wrap">
-<nav><div class="brand"><img src="images/headshot.png" alt="Peter Chibuzor"><div><strong style="font-size:22px">Peter Chibuzor</strong><br><span style="color:#93c5fd">AI Automation & RevOps | n8n Enterprise Automation</span></div></div><a class="btn" href="mailto:farispeters8@gmail.com">Email me</a></nav>
-<section class="hero"><h1>I build systems that reply, book & follow up.</h1><p>Supervised AI lead follow-up, CRM pipeline, booking and reporting in one system. Enquiries answered in seconds with human control, quotes chased until answered, owners see the numbers. AI does the chasing; you do the work only humans can do.</p><div class="pills"><span>n8n Enterprise Automation</span><span>GoHighLevel</span><span>HubSpot</span><span>Power BI</span><span>CRM & RevOps</span></div></section>
-<h2>Services</h2><div class="grid">
-<div class="card"><div class="num">1</div><h3>Speed-to-Lead Systems</h3><p class="muted">Home services · catering · clinics · agencies · SMEs</p><p>Every enquiry answered in under a minute, qualified, and sent a booking link, at 2pm or 2am, Saturday included.</p><span class="tag">Instant email / SMS / WhatsApp reply</span><span class="tag">Qualification & routing</span><span class="tag">Booking, reminders, no-show follow-up</span></div>
-<div class="card"><div class="num">2</div><h3>Missed-Call Text-Back & Estimate Capture</h3><p class="muted">Trades · HVAC · restaurants · local services</p><p>The call you cannot take still becomes a job. The customer gets a text in seconds; you get photos, video and details before you leave the house.</p><span class="tag">Missed-call text-back</span><span class="tag">Photo / video request</span><span class="tag">Quote chase</span></div>
-<div class="card"><div class="num">3</div><h3>CRM, Pipeline & Owner Reporting</h3><p class="muted">HubSpot · GoHighLevel · Power BI · Excel</p><p>Every lead tracked New to Booked to Paid, follow-up sequences that do not forget, and a dashboard owners actually read.</p><span class="tag">Pipeline setup</span><span class="tag">Follow-up sequences</span><span class="tag">KPI dashboards</span></div>
+<nav><div class="brand"><img src="images/headshot.png" alt="Peter Chibuzor"><div><strong style="font-size:21px">Peter Chibuzor</strong><br><span style="color:#93c5fd">AI Automation & RevOps | n8n Enterprise Automation</span></div></div>
+<div class="links"><a href="#services">Services</a><a href="#proof">Proof</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="https://calendar.app.google/CTLamoafriQYbpWZA" target="_blank" rel="noopener">Book a call</a></nav>
+
+<section class="hero"><div>
+<div class="eyebrow">n8n Enterprise Automation · Supervised AI · RevOps</div>
+<h1>I build systems that <span class="grad">reply, book & follow up.</span></h1>
+<p>Your enquiries do not wait for office hours. Neither should your reply. I connect supervised AI, CRM, booking and reporting into one system that answers in seconds with human control, chases quotes until they are answered, and shows owners the numbers.</p>
+<p><strong>AI does the chasing. You do the work only humans can do.</strong></p>
+<div class="pills"><span>n8n Enterprise Automation</span><span>GoHighLevel</span><span>HubSpot</span><span>Klaviyo</span><span>Power BI</span><span>Excel & SQL</span><span>CRM & RevOps</span></div>
+<p><a class="btn gold" href="https://calendar.app.google/CTLamoafriQYbpWZA" target="_blank" rel="noopener">Book a 10-minute Reply Leak Check</a> <a class="btn" href="#proof">See proof</a></p>
+</div><div class="portrait"><img src="images/headshot.png" alt="Peter Chibuzor portrait"><div class="badge">Peter Chibuzor<br><span style="color:#6ee7b7">Reply · Book · Follow Up · Report</span></div></div></section>
+
+<div class="stats">
+<div class="stat"><b>&lt; 60s</b><br>target first reply, day or night</div>
+<div class="stat"><b>5 years</b><br>marketing, branding & CRM</div>
+<div class="stat"><b>1 system</b><br>reply, booking, pipeline, reporting</div>
+<div class="stat"><b>Human</b><br>control on every risky reply</div>
 </div>
-<h2>Proof, honestly labelled</h2><div class="grid">
-<div class="card"><h3>Enquiry-to-Booking Automation</h3><p class="muted">Real build, tested</p><p>Google Form to Sheets log to n8n to AI reply to Gmail booking link to Google Calendar appointment. One lead, one reply, human control.</p></div>
-<div class="card"><h3>Orders Summary Automation</h3><p class="muted">Real build, tested</p><p>Google Sheets trigger to n8n AI summary to Gmail notification for each new order.</p></div>
-<div class="card"><h3>GoHighLevel Pipeline</h3><p class="muted">Practice build</p><p>Med spa pipeline built to test stages, follow-up and booking flow.</p></div>
+
+<div class="marquee"><span>REPLY IN SECONDS ✦ BOOK THE CALL ✦ CHASE THE QUOTE ✦ REMIND BEFORE NO-SHOW ✦ REPORT THE MONEY ✦ TRAIN THE TEAM ✦ REPLY IN SECONDS ✦ BOOK THE CALL ✦ CHASE THE QUOTE ✦ REMIND BEFORE NO-SHOW ✦ REPORT THE MONEY ✦ TRAIN THE TEAM ✦&nbsp;</span></div>
+
+<h2 id="services">Services</h2><p class="sub">Built for owner-operator and growing SMEs: home services, catering and events, clinics, agencies, real estate, legal, tutoring, driving schools, removals, and any business where an unanswered enquiry becomes somebody else's job.</p>
+<div class="grid">
+<div class="card reveal"><div class="num">1</div><h3>Speed-to-Lead Systems</h3><p class="muted">Enquiry → reply → booking</p><p>Every enquiry answered in under a minute, qualified, and sent a booking link at 2pm or 2am, Saturday included.</p><span class="tag">Instant email / SMS / WhatsApp</span><span class="tag">Qualification & routing</span><span class="tag">Booking & reminders</span><span class="tag">No-show follow-up</span></div>
+<div class="card reveal"><div class="num">2</div><h3>Missed-Call Text-Back & Estimate Capture</h3><p class="muted">Trades · HVAC · local services</p><p>The call you cannot take still becomes a job. Customer gets a text in seconds; you get photos, video, suburb and job details before you leave the house.</p><span class="tag">Missed-call text-back</span><span class="tag">Photo / video request</span><span class="tag">Quote chase</span></div>
+<div class="card reveal"><div class="num">3</div><h3>Quote-to-Cash Chase</h3><p class="muted">Quotes sent, then silence? Fixed.</p><p>Automatic, polite follow-up sequences after every quote, with human handover when a customer replies with questions, objections or ready-to-book signals.</p><span class="tag">Follow-up sequences</span><span class="tag">Objection routing</span><span class="tag">Deposit / booking step</span></div>
+<div class="card reveal"><div class="num">4</div><h3>CRM & Pipeline RevOps</h3><p class="muted">HubSpot · GoHighLevel · Klaviyo</p><p>Clean pipeline stages, segmentation, lead scoring, task alerts and reporting so no lead lives and dies inside an inbox.</p><span class="tag">Pipeline setup</span><span class="tag">Segmentation</span><span class="tag">Data hygiene</span></div>
+<div class="card reveal"><div class="num">5</div><h3>Owner Dashboards & BI</h3><p class="muted">Power BI · Excel · SQL</p><p>Enquiries, bookings, quotes, conversion and revenue in one dashboard owners actually read every Monday morning.</p><span class="tag">KPI dashboards</span><span class="tag">Weekly reports</span><span class="tag">Conversion tracking</span></div>
+<div class="card reveal"><div class="num">6</div><h3>Team Training & Supervision</h3><p class="muted">Supervised AI, not rogue AI</p><p>Guardrails, approval rules, error alerts and team training. Risky replies stop for a human. Safe conversations keep moving.</p><span class="tag">Guardrails</span><span class="tag">Human handover</span><span class="tag">Team training</span></div>
 </div>
-<h2>Process</h2><p>10-minute Reply Leak Check → map where enquiries wait → demo the fix → build and test → train your team → report weekly. Keep the map either way.</p>
-<p><a class="btn" href="mailto:farispeters8@gmail.com?subject=Reply%20Leak%20Check">Book a Reply Leak Check</a></p>
-<footer>Peter Chibuzor · AI Automation & RevOps Specialist | n8n Enterprise Automation<br><a href="mailto:farispeters8@gmail.com">farispeters8@gmail.com</a> · <a href="https://www.linkedin.com/in/peter-chibuzor-0ab063452/">LinkedIn</a></footer>
-</div></body></html>
+
+<h2 id="proof">Proof, honestly labelled</h2><p class="sub">No invented client results. Real builds are labelled real. Practice builds are labelled practice. Concept demos are labelled concept.</p>
+<div class="grid">
+<div class="card reveal"><h3>Enquiry-to-Booking Automation</h3><p class="muted">Real build · tested</p><p>Google Form → Sheets log → n8n → AI reply → Gmail booking link → Google Calendar appointment. One lead, one reply, human control.</p></div>
+<div class="card reveal"><h3>Orders Summary Automation</h3><p class="muted">Real build · tested</p><p>Google Sheets trigger → n8n → AI summary → Gmail notification for each new order, so operations sees every order without refreshing a sheet.</p></div>
+<div class="card reveal"><h3>GoHighLevel Pipeline</h3><p class="muted">Practice build</p><p>Med spa pipeline built to test stages, follow-up timing and booking flow inside a CRM.</p></div>
+<div class="card reveal"><h3>Reply Leak Check Demo</h3><p class="muted">Working demo</p><p>See exactly where enquiries wait, how supervised AI replies, when a human takes over, and what the owner report looks like.</p><p><a class="btn" href="https://calendar.app.google/CTLamoafriQYbpWZA" target="_blank" rel="noopener">See it live</a></p></div>
+</div>
+
+<h2 id="process">How it works</h2>
+<div class="flow"><div class="step">1. Reply Leak Check</div><div class="arrow">→</div><div class="step">2. Map the leak</div><div class="arrow">→</div><div class="step">3. Demo the fix</div><div class="arrow">→</div><div class="step">4. Build & test</div><div class="arrow">→</div><div class="step">5. Train team</div><div class="arrow">→</div><div class="step">6. Report weekly</div></div>
+<p class="sub">Start with 10 minutes. I show where enquiries wait, demo the flow, and map the first fix. You keep the map either way. Scope and price come only after value is clear.</p>
+
+<h2 id="about">About Peter</h2>
+<p class="sub">I am Peter Chibuzor, AI Automation & RevOps Specialist. Five years in digital marketing, branding, SEO, web design, email/CRM automation and lead generation, now building n8n enterprise automation systems for service businesses that cannot afford slow replies.</p>
+<div class="timeline">
+<div><b>Marketing & CRM foundation</b><br>HubSpot, Klaviyo, email automation, segmentation, lead generation and campaign reporting.</div>
+<div><b>Automation builder</b><br>n8n workflows connecting forms, Sheets, Gmail, Calendar, CRM and AI models with human control.</div>
+<div><b>Business intelligence</b><br>Power BI, Excel and SQL reporting that turns business data into decisions.</div>
+<div><b>Certifications</b><br>HubSpot Revenue Operations 2024 · Coursera Digital Marketing Operations & Analytics 2026 · Udemy n8n Total 2026.</div>
+</div>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>Will AI reply without my control?</summary><p>No. Supervised AI follows your rules. Prices, dates, sensitive topics and risky replies stop for human approval.</p></details>
+<details><summary>What tools do you use?</summary><p>n8n enterprise automation, GoHighLevel, HubSpot, Klaviyo, Google Workspace, Power BI, Excel and SQL, connected to the tools you already use.</p></details>
+<details><summary>How fast can we start?</summary><p>Reply Leak Check first, 10 minutes. Then a focused pilot on your biggest leak: missed enquiries, quote chase, booking or reporting.</p></details>
+<details><summary>Do you train our team?</summary><p>Yes. Systems include training, guardrails and owner reporting so your team can run them confidently.</p></details>
+
+<section class="cta"><h2 style="margin-top:0">Your next enquiry is already coming.</h2><p>Will it get a reply in seconds, or silence until morning?</p><p><a class="btn gold" href="https://calendar.app.google/CTLamoafriQYbpWZA" target="_blank" rel="noopener">Book a Reply Leak Check</a></p><p>farispeters8@gmail.com</p></section>
+
+<footer>Peter Chibuzor · AI Automation & RevOps Specialist | n8n Enterprise Automation<br>
+<a href="mailto:farispeters8@gmail.com">farispeters8@gmail.com</a> ·
+<a href="https://www.linkedin.com/in/peter-chibuzor-0ab063452/" target="_blank" rel="noopener">LinkedIn</a> ·
+<a href="https://x.com/obiconsults" target="_blank" rel="noopener">X</a> ·
+<a href="https://www.upwork.com/freelancers/~016694fe17746a6f5c" target="_blank" rel="noopener">Upwork</a> ·
+<a href="https://calendar.app.google/CTLamoafriQYbpWZA" target="_blank" rel="noopener">Book a call</a></footer>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
